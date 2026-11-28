@@ -155,8 +155,8 @@ class ZeroBasedBudgetingStrategy(BudgetingStrategy):
             ),
             "emergency": BudgetAllocation(
                 category="Emergency Fund",
-                percentage=5,
-                amount=monthly_income * 0.05
+                percentage=10,
+                amount=monthly_income * 0.10
             ),
         }
 
